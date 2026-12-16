@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/header.svg" alt="Sneha S J, full stack developer. 100+ REST endpoints, 2 platforms, 2 freelance clients" width="100%"></p>
+<p align="center"><img src="header.svg" alt="Sneha S J, full stack developer. 100+ REST endpoints, 2 platforms, 2 freelance clients" width="100%"></p>
 
 > *Learn it, build it, test it. Then learn the next thing.*
 
