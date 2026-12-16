@@ -18,7 +18,7 @@
 
 ## Journey
 
-<img src="assets/timeline.svg" alt="Timeline of internships and roles from May 2024 to November 2026" width="100%">
+<img src="timeline.svg" alt="Timeline of internships and roles from May 2024 to November 2026" width="100%">
 
 ## Impact at Qbic Catalyst Partners
 
