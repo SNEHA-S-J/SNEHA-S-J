@@ -1,46 +1,42 @@
+<p align="center"><img src="assets/header.svg" alt="Sneha S J, full stack developer. 100+ REST endpoints, 2 platforms, 2 freelance clients" width="100%"></p>
 
-# Hi, I'm Sneha S J 👋
+> *Learn it, build it, test it. Then learn the next thing.*
 
-### Software Engineer | Backend Developer | Data Analytics Enthusiast
+## Contribution streak
 
-I'm a Computer Science and Engineering graduate based in Bengaluru, India, passionate about building scalable applications, developing backend systems, designing REST APIs, and working with data-driven solutions.
+<p align="center"><img src="https://streak-stats.demolab.com?user=SNEHA-S-J&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak"></p>
 
-I enjoy solving real-world problems through software development and continuously improving my technical skills.
+## Toolbox
 
-## 💻 Technical Skills
+| | |
+|---|---|
+| **Backend** | ![Node.js](https://img.shields.io/badge/Node.js-1D5FAE?style=flat-square) ![Express.js](https://img.shields.io/badge/Express.js-1D5FAE?style=flat-square) ![Java](https://img.shields.io/badge/Java-1D5FAE?style=flat-square) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-1D5FAE?style=flat-square) ![Python](https://img.shields.io/badge/Python-1D5FAE?style=flat-square) |
+| **Frontend** | ![React](https://img.shields.io/badge/React-1D5FAE?style=flat-square) ![Angular](https://img.shields.io/badge/Angular-1D5FAE?style=flat-square) |
+| **Data** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1D5FAE?style=flat-square) ![MySQL](https://img.shields.io/badge/MySQL-1D5FAE?style=flat-square) ![Supabase](https://img.shields.io/badge/Supabase-1D5FAE?style=flat-square) ![Power BI](https://img.shields.io/badge/Power_BI-1D5FAE?style=flat-square) |
+| **Tools** | ![Git](https://img.shields.io/badge/Git-1D5FAE?style=flat-square) ![Jenkins](https://img.shields.io/badge/Jenkins-1D5FAE?style=flat-square) ![Playwright](https://img.shields.io/badge/Playwright-1D5FAE?style=flat-square) ![Linux](https://img.shields.io/badge/Linux-1D5FAE?style=flat-square) |
+| **ML** | ![TensorFlow](https://img.shields.io/badge/TensorFlow-1D5FAE?style=flat-square) ![SHAP](https://img.shields.io/badge/SHAP-1D5FAE?style=flat-square) ![Gradio](https://img.shields.io/badge/Gradio-1D5FAE?style=flat-square) |
 
-- **Programming:** Java, JavaScript, Python
-- **Backend:** Node.js, Express.js, Spring Boot, REST APIs
-- **Frontend:** React, Angular, HTML, CSS
-- **Databases:** PostgreSQL, MySQL
-- **Data & Analytics:** Python, Power BI, Data Analysis
-- **Testing:** API Testing, Playwright
-- **Tools:** Git, GitHub, VS Code
+## Journey
 
-## 🚀 Featured Projects
+<img src="assets/timeline.svg" alt="Timeline of internships and roles from May 2024 to November 2026" width="100%">
 
-- **RentalEase Hub** – Full-stack application developed as part of Infosys Springboard.
-- **Educational App** – Application development project.
-- **Waypoint Management System** – JavaScript-based project.
-- **Portfolio Website** – Personal developer portfolio.
+## Impact at Qbic Catalyst Partners
 
-## 💼 Professional Experience
+- Built 100+ REST API endpoints across 2 platforms, including an industry based website built end to end with 60–80 active users.
+- Fixed 300 bugs with the QA team and wrote 20+ Playwright tests.
+- Set up staging for an event management system on a Linux VPS with PostgreSQL, SSL and Jenkins.
 
-- Experience working on backend development and database-driven applications.
-- Developed REST API functionality and worked with database integrations.
-- Experience with application testing, debugging and collaborative development.
+## Projects
 
-## 🎯 Current Focus
+- **Weather Prediction using Explainable AI**: LSTM scored best among the models compared (R² 0.90, RMSE 3.48), with SHAP explanations in a Gradio app.
+- **RentalEase Hub**: rental management app with Spring Boot, Angular and MySQL.
+- **Educational App**: team testing app with Python, React and REST APIs.
+- **Freelance**: a community matrimony page used by about 100 users, and Power BI dashboards for political and research work.
 
-- Backend Engineering
-- Full Stack Development
-- REST API Development and Testing
-- Data Analytics
-- Problem Solving and DSA
+## Achievements
 
-## 📫 Connect With Me
+Best Proficiency Award, State-Level Hackathon. Achievers Award, KIOT. 300+ problems solved on LeetCode.
 
-- Portfolio: https://snehasj.vercel.app
-- LinkedIn: https://www.linkedin.com/in/sneha-s-jay/
-- LeetCode: https://leetcode.com/sneha-s-j
-- Email: s.j.sneha2005@gmail.com
+## Find me
+
+[LinkedIn](https://linkedin.com/in/sneha-s-jay) | [Portfolio](https://sneha-jay.vercel.app) | [LeetCode](https://leetcode.com/u/sneha-s-j/) | [Email](mailto:s.j.sneha2005@gmail.com)
